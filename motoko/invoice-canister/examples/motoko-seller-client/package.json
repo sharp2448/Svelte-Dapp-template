@@ -19,19 +19,19 @@
     "@dfinity/principal": "0.10.3",
     "assert": "2.0.0",
     "buffer": "6.0.3",
-    "copy-webpack-plugin": "^9.0.1",
+    "copy-webpack-plugin": "^14.0.0",
     "css-loader": "^6.6.0",
     "events": "3.3.0",
     "html-webpack-plugin": "5.5.0",
     "process": "0.11.10",
     "stream-browserify": "3.0.0",
     "style-loader": "^3.3.1",
-    "terser-webpack-plugin": "5.2.5",
+    "terser-webpack-plugin": "5.4.0",
     "ts-loader": "^9.2.6",
     "util": "0.12.4",
-    "webpack": "5.63.0",
+    "webpack": "5.105.4",
     "webpack-cli": "4.9.1",
-    "webpack-dev-server": "^4.4.0"
+    "webpack-dev-server": "^5.2.1"
   },
   "browserslist": [
     "last 2 chrome version",
@@ -41,7 +41,7 @@
   ],
   "dependencies": {
     "@adobe/react-spectrum": "^3.16.3",
-    "@dfinity/auth-client": "^0.10.3",
+    "@dfinity/auth-client": "^3.4.3",
     "local-storage": "^2.0.0",
     "react": "^17.0.2",
     "react-dom": "^17.0.2",
