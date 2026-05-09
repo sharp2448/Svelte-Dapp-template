@@ -23,12 +23,12 @@
     "jest": "^27.4.7",
     "jest-cli": "^27.4.7",
     "regenerator-runtime": "^0.13.9",
-    "webpack": "^5.67.0",
+    "webpack": "^5.106.2",
     "webpack-cli": "^4.9.2",
-    "webpack-dev-server": "^4.7.3"
+    "webpack-dev-server": "^5.2.1"
   },
   "dependencies": {
-    "@dfinity/identity": "^0.10.2",
+    "@dfinity/identity": "^3.4.3",
     "sha256": "^0.2.0"
   }
 }
