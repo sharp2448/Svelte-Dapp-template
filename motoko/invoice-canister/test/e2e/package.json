@@ -28,7 +28,7 @@
     "webpack-dev-server": "^4.7.3"
   },
   "dependencies": {
-    "@dfinity/identity": "^0.10.2",
+    "@dfinity/identity": "^3.4.3",
     "sha256": "^0.2.0"
   }
 }
