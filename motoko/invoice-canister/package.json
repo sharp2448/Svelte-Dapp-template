@@ -56,7 +56,7 @@
   },
   "homepage": "https://github.com/dfinity/invoice-canister#readme",
   "devDependencies": {
-    "@babel/core": "^7.17.5",
-    "@babel/node": "^7.16.8"
+    "@babel/core": "^8.0.1",
+    "@babel/node": "^8.0.1"
   }
 }
